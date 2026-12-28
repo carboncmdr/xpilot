@@ -6,6 +6,12 @@
 
 ## [未发布]
 
+### 变更（仓库名改为小写 `xpilot`，2026-12-28）
+
+- **为什么改**：用户 2026-12-28 统一仓库命名口径，GitHub 仓库 `carboncmdr/XPilot` 改名为小写 `carboncmdr/xpilot`（GitHub 地址大小写不敏感，但链接与自更新拉取都应以规范写法为准）。
+- **改了什么**：① `xpilot/updater.py` 的 `REPO_NAME` 由 `XPilot` 改为 `xpilot`（`--update` / `rollback` 按新名拉 Release 与源码）；② `tests/test_updater.py` 两条 pip 安装 URL 期望值同步改小写；③ `README.md` / `README_cn.md` 里指向仓库的链接（GitHub Release、项目地址）与 `git clone` / `cd` 示例改小写，并在顶部 logo 下加居中 H1 `XPilot` 品牌标题——品牌名与标题仍保留 `XPilot`。
+- **回归检查**：仓库其余位置的 `XPilot` 与本次无关（`CHANGELOG.md` 历史记录、`AGENTS.md` / `.pi/APPEND_SYSTEM.md` 标题、`assets/logo.svg` 图内文字、README logo 的 alt）；`pyproject.toml` / `setup.py` / `.github/workflows` 不含仓库 URL，无需改动；`make test` 全绿。
+
 ### 变更（AGENTS.md 角色口径改为四级 agentLeader / projLeader / agentWorker / projWorker，2026-12-18）
 
 - **为什么改**：用户 2026-12-18 重定义全团队会话角色——`subLeader` 更名 `projLeader`，`Worker` 按所属项目拆成 `agentWorker` / `projWorker`，子项目会话改用 `<项目名>-projLeader` / `<项目名>-projWorker` 命名、不用负责人名字；本仓 2026-11-25 的三级口径已过期。

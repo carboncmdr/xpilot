@@ -1,6 +1,8 @@
 <div align="center">
   <img src="assets/logo.svg" alt="XPilot logo" width="380">
 
+  <h1>XPilot</h1>
+
   <p>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
     <img src="https://img.shields.io/badge/Version-v0.7.1-blue" alt="Version: 0.7.1">
@@ -80,8 +82,8 @@ Windows users: the official script does not support Windows. Download the matchi
 Install from source (editable mode):
 
 ```bash
-git clone https://github.com/carboncmdr/XPilot.git
-cd XPilot
+git clone https://github.com/carboncmdr/xpilot.git
+cd xpilot
 pip install -e .
 ```
 
@@ -235,7 +237,7 @@ xpilot switch another_node
 
 #### `--update` - Update to the latest release
 
-Checks the project's [GitHub Release](https://github.com/carboncmdr/XPilot/releases) for a newer version and, if one exists, downloads and installs it automatically (preferring the wheel attached to the release, then the sdist tarball, falling back to building from the tagged source if neither is present).
+Checks the project's [GitHub Release](https://github.com/carboncmdr/xpilot/releases) for a newer version and, if one exists, downloads and installs it automatically (preferring the wheel attached to the release, then the sdist tarball, falling back to building from the tagged source if neither is present).
 
 ```bash
 xpilot --update
@@ -247,7 +249,7 @@ The update source is GitHub Release (this project is not published on PyPI). If 
 
 #### `rollback` - Roll back to a previous release
 
-Installs an older [GitHub Release](https://github.com/carboncmdr/XPilot/releases). Without `--version`, it rolls back to the release immediately older than the currently running version. With `--version X.Y.Z`, it installs that exact release. Installation reuses the same assets as `--update` (wheel, then sdist tarball, then the tagged source).
+Installs an older [GitHub Release](https://github.com/carboncmdr/xpilot/releases). Without `--version`, it rolls back to the release immediately older than the currently running version. With `--version X.Y.Z`, it installs that exact release. Installation reuses the same assets as `--update` (wheel, then sdist tarball, then the tagged source).
 
 ```bash
 # Roll back to the previous release
@@ -910,4 +912,4 @@ If you reuse or redistribute any part of this project, please:
 - Retain the above copyright notice and the MIT license text.
 - Credit the project by linking back to its source.
 
-**Project URL:** [https://github.com/carboncmdr/XPilot](https://github.com/carboncmdr/XPilot)
+**Project URL:** [https://github.com/carboncmdr/xpilot](https://github.com/carboncmdr/xpilot)
